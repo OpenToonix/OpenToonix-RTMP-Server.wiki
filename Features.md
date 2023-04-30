@@ -12,3 +12,9 @@ OpenToonix RTMP Server is currently in its early stages. This page shows the cur
 | Feature    | Support |
 | ---------- | ------- |
 | Use emotes | ❌     |
+
+## Minigames
+
+| Feature | Support |
+| ------- | ------- |
+| PvP     | ❌     |
